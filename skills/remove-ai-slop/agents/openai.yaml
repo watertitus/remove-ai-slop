@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remove AI Slop"
+  short_description: "Detect and remove AI slop in projects"
+  default_prompt: "Use $remove-ai-slop to detect and remove confirmed AI slop while preserving branding and functionality."
